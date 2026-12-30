@@ -2,9 +2,12 @@
 
 > *Infraestrutura aberta para finanças verificáveis, publicação resiliente sem censura centralizada e engenharia de interesse público.*
 
+[![Portal Unificado](https://img.shields.io/badge/Portal%20Unificado-scorpioncodebr.github.io-2563eb?style=flat-square)](https://scorpioncodebr.github.io/)
 [![Portfolio Health Dashboard](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/portfolio-dashboard.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub#painel-de-sa%C3%BAde-do-portf%C3%B3lio)
 [![Hub CI](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)
 [![BankProof Lean 4 Check](https://github.com/ScorpionCodeBr/bank-proof/actions/workflows/lean-formal-check.yml/badge.svg)](https://github.com/ScorpionCodeBr/bank-proof/issues/1)
+
+> **Portal Web Unificado (PT-BR / EN):** **[https://scorpioncodebr.github.io/](https://scorpioncodebr.github.io/)** — busca, filtros por trilha, 13 sites/apps ao vivo, 6 Releases com assinatura SLSA/Sigstore e 31 teoremas Lean 4.
 
 Building deterministic, auditable, open-source protocols and tools across **four focused tracks** — prioritizing verifiable math over blind trust, offline-first resilience, and transparent limits.
 
