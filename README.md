@@ -2,6 +2,10 @@
 
 > *Infraestrutura aberta para finanças verificáveis, publicação resiliente sem censura centralizada e engenharia de interesse público.*
 
+[![Portfolio Health Dashboard](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/portfolio-dashboard.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub#painel-de-sa%C3%BAde-do-portf%C3%B3lio)
+[![Hub CI](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)
+[![BankProof Lean 4 Check](https://github.com/ScorpionCodeBr/bank-proof/actions/workflows/lean-formal-check.yml/badge.svg)](https://github.com/ScorpionCodeBr/bank-proof/issues/1)
+
 Building deterministic, auditable, open-source protocols and tools across **four focused tracks** — prioritizing verifiable math over blind trust, offline-first resilience, and transparent limits.
 
 ---
@@ -9,11 +13,11 @@ Building deterministic, auditable, open-source protocols and tools across **four
 ## 1. Products for Real People · *Produtos para Usuários Finais*
 Local-first, zero-account, zero-tracking software designed to preserve knowledge, audio, and independent publishing without central servers or global takedown switches:
 
-| Project | What it is | Stack | Status |
+| Project | What it is | Stack | Release & Status |
 |---|---|---|---|
-| **[LIV (`cypherlibrary`)](https://github.com/ScorpionCodeBr/cypherlibrary)** | Local-first digital library & reader with opt-in peer sync, cryptographic integrity, and local anti-spam / content-safety controls. | Python · HTML/CSS | Active · v0.42+ · CI passing |
-| **[VOX (`cypheraudio`)](https://github.com/ScorpionCodeBr/cypheraudio)** | Offline-first audiobook player & volunteer peer network with low-end hardware budgets and local safety filtering. | Python · JS/HTML | Active · v1.6+ · CI passing |
-| **[CypherStack](https://github.com/ScorpionCodeBr/cypherstack)** | Decentralized publishing platform (Python + TypeScript) with signed posts, local moderation, and anti-spam admission quotas. | Python · TypeScript | Active · v0.2+ · CI passing |
+| **[LIV (`cypherlibrary`)](https://github.com/ScorpionCodeBr/cypherlibrary)** | Local-first digital library & reader with opt-in peer sync, cryptographic integrity, and local anti-spam / content-safety controls. | Python · HTML/CSS | [`v0.42.15`](https://github.com/ScorpionCodeBr/cypherlibrary/releases/tag/v0.42.15) · CI passing |
+| **[VOX (`cypheraudio`)](https://github.com/ScorpionCodeBr/cypheraudio)** | Offline-first audiobook player & volunteer peer network with low-end hardware budgets and local safety filtering. | Python · JS/HTML | [`v1.6.64`](https://github.com/ScorpionCodeBr/cypheraudio/releases/tag/v1.6.64) · CI passing |
+| **[CypherStack](https://github.com/ScorpionCodeBr/cypherstack)** | Decentralized publishing platform (Python + TypeScript) with signed posts, local moderation, and anti-spam admission quotas. | Python · TypeScript | [`v0.2.1`](https://github.com/ScorpionCodeBr/cypherstack/releases/tag/v0.2.1) · CI passing |
 
 ---
 
