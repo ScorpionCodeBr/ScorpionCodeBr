@@ -1,0 +1,64 @@
+# ScorpionCodeBr — Open Infrastructure for Verifiable Finance, Resilient Media & Public Debate
+
+> *Infraestrutura aberta para finanças verificáveis, publicação resiliente sem censura centralizada e engenharia de interesse público.*
+
+Building deterministic, auditable, open-source protocols and tools across **four focused tracks** — prioritizing verifiable math over blind trust, offline-first resilience, and transparent limits.
+
+---
+
+## 1. Products for Real People · *Produtos para Usuários Finais*
+Local-first, zero-account, zero-tracking software designed to preserve knowledge, audio, and independent publishing without central servers or global takedown switches:
+
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| **[LIV (`cypherlibrary`)](https://github.com/ScorpionCodeBr/cypherlibrary)** | Local-first digital library & reader with opt-in peer sync, cryptographic integrity, and local anti-spam / content-safety controls. | Python · HTML/CSS | Active · v0.42+ · CI passing |
+| **[VOX (`cypheraudio`)](https://github.com/ScorpionCodeBr/cypheraudio)** | Offline-first audiobook player & volunteer peer network with low-end hardware budgets and local safety filtering. | Python · JS/HTML | Active · v1.6+ · CI passing |
+| **[CypherStack](https://github.com/ScorpionCodeBr/cypherstack)** | Decentralized publishing platform (Python + TypeScript) with signed posts, local moderation, and anti-spam admission quotas. | Python · TypeScript | Active · v0.2+ · CI passing |
+
+---
+
+## 2. Verifiable Finance & Cryptographic Protocols · *Finanças Verificáveis & Protocolos*
+Auditable solvency, deterministic UTXO/BFT consensus, and Bitcoin-anchored financial mechanisms:
+
+| Project | Focus | Highlights |
+|---|---|---|
+| **[BankProof](https://github.com/ScorpionCodeBr/bank-proof)** | Continuous public Proof of Liabilities & banking solvency. | **Open Challenge ([Issue #1](https://github.com/ScorpionCodeBr/bank-proof/issues/1)):** Prove the 9 Merkle sum-tree theorems in Lean 4 with zero `sorry`. |
+| **[OnionCoin](https://github.com/ScorpionCodeBr/OnionCoin)** | Deterministic UTXO cryptocurrency (`UTXO_ONION_STREAM` + `Chrono-Bond BFT`). | Rust workspace + zero-dependency Python oracle; 0 onion hashes on cooperative settle. |
+| **[Satoshi Dollar](https://github.com/ScorpionCodeBr/satoshi-dollar)** | BTC-backed synthetic dollar design with DLC vaults & threshold oracles. | Python simulation + Rust Taproot/MuSig2 vault math (`satd-vault`). |
+| **[Satoshi Mirror](https://github.com/ScorpionCodeBr/satoshi-mirror)** | Synthetic asset & derivatives emulation anchored to Bitcoin L1 vaults. | Closed v1.0 engineering ruler (20/20 slices). |
+| **[Satoshi Forex DEX](https://github.com/ScorpionCodeBr/satoshi-forex-dex)** | Bilateral Tier-1 USD/EUR/BRL FX protocol with FROST/DLC architecture. | Closed v1.0 ruler (37/37 slices), Rust + Python regtest/property suites. |
+| **[BTCDOWN Inverse Token](https://github.com/ScorpionCodeBr/btcdown-inverse-token)** | Quantitative study & Foundry/Python simulation of inverse BTC exposure. | Foundry + real-history simulation & daily forward measurements. |
+| **[BTC-2140](https://github.com/ScorpionCodeBr/BTC-2140)** | Long-term Bitcoin security-budget & fee-market simulator in Rust. | Rust simulation crate + bilingual research paper. |
+
+---
+
+## 3. Public Policy Monographs & Interactive Sites · *Debate Público & Simuladores Ao Vivo*
+Published live on GitHub Pages for open economic, monetary, and infrastructure debate:
+
+- **[The Computerized Economy & The Multilateral Obligation Clearinghouse](https://scorpioncodebr.github.io/multilateral-clearing-economy/)** ([repo](https://github.com/ScorpionCodeBr/multilateral-clearing-economy)) — Trilingual monograph (**EN / PT-BR / ES**) + live browser & Python integer-cent graph-clearing simulator connecting tokenized solvency, smart-contract retail consignment, and proportional multilateral clearing of trade bills, checks, promissory notes, and *precatórios*.
+- **[O Quantum da Impressão Monetária](https://scorpioncodebr.github.io/quantum-monetario/)** ([repo](https://github.com/ScorpionCodeBr/quantum-monetario)) — Editorial essay on fiat supply opacity, wartime counterfeiting, outsourced currency printing, and continuous blockchain auditability.
+- **[Propostas Drex / Pix](https://github.com/ScorpionCodeBr/propostas-drex-pix)** — Trilingual public-debate proposals originally submitted to Brazil's programmable financial infrastructure (Drex) pilot.
+- **[Farol](https://github.com/ScorpionCodeBr/farol)** — Technical & public-policy proposal and simulation suite for resilient terrestrial georeferencing in Brazil.
+
+---
+
+## 4. Resilience, Forensics & Engineering Tools · *Resiliência, Perícia & Pesquisa*
+
+- **[ResilientMesh Protocol](https://github.com/ScorpionCodeBr/resilientmesh-protocol)** — Delay-tolerant offline mesh messaging & payment-intent spec with cross-language conformance vectors (Python / JS / Rust / Kotlin).
+- **[Forensic Email](https://github.com/ScorpionCodeBr/forensic-email)** — Offline cryptographic email & header forensic verification toolkit.
+- **[Pix Mesh](https://github.com/ScorpionCodeBr/pix-mesh)** — Specification and validation tooling for resilient offline/mesh Pix payment workflows.
+- **[CronoHash](https://github.com/ScorpionCodeBr/cronohash)** & **[Crono-Campo](https://github.com/ScorpionCodeBr/crono-campo)** — Windowed cryptographic timestamping & temporal proof verification.
+- **[CypherVerify](https://github.com/ScorpionCodeBr/cypherverify)** & **[Satoshi Bench](https://github.com/ScorpionCodeBr/satoshi-bench)** — Cross-implementation signature/verification & benchmarking utilities.
+- **[BitChem NIV](https://github.com/ScorpionCodeBr/bitchem-niv)** & **[Crypto Trading Robot Simulator](https://github.com/ScorpionCodeBr/crypto-trading-robot-simulator)** — Forward-measured empirical & paper-trading quantitative simulators.
+
+---
+
+## Continuous Quality & Maintenance · *Automação Padronizada*
+All 21 code repositories are connected to **[`ai-auto-improve-hub`](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)** — a centralized, staggered-schedule GitHub Actions architecture with strict test baselines, global pause control (`control.json`), and human-reviewed atomic Pull Requests.
+
+---
+
+### How to Contribute · *Como Contribuir*
+- **Formal verification:** Take on the Lean 4 Merkle sum-tree proof challenge in [`bank-proof#1`](https://github.com/ScorpionCodeBr/bank-proof/issues/1).
+- **Real-world testing:** Test the Windows installers for [LIV](https://github.com/ScorpionCodeBr/cypherlibrary/issues/3) or [VOX](https://github.com/ScorpionCodeBr/cypheraudio/issues/4), or review plain-language docs.
+- **Public debate:** Share feedback, critiques, or adversarial reviews on any specification or monograph via GitHub Issues.
