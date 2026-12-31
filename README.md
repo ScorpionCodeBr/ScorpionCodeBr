@@ -18,7 +18,7 @@ Local-first, zero-account, zero-tracking software designed to preserve knowledge
 
 | Project | What it is | Stack | Release & Status |
 |---|---|---|---|
-| **[LIV (`cypherlibrary`)](https://github.com/ScorpionCodeBr/cypherlibrary)** | Local-first digital library & reader with opt-in peer sync, cryptographic integrity, and local anti-spam / content-safety controls. | Python · HTML/CSS | [`v0.42.15`](https://github.com/ScorpionCodeBr/cypherlibrary/releases/tag/v0.42.15) · CI passing |
+| **[LIV (`cypherlibrary`)](https://github.com/ScorpionCodeBr/cypherlibrary)** | Local-first digital library & reader with opt-in peer sync, cryptographic integrity, and local anti-spam / content-safety controls. | Python · HTML/CSS | [`v0.42.16`](https://github.com/ScorpionCodeBr/cypherlibrary/releases/tag/v0.42.16) · CI passing |
 | **[VOX (`cypheraudio`)](https://github.com/ScorpionCodeBr/cypheraudio)** | Offline-first audiobook player & volunteer peer network with low-end hardware budgets and local safety filtering. | Python · JS/HTML | [`v1.6.64`](https://github.com/ScorpionCodeBr/cypheraudio/releases/tag/v1.6.64) · CI passing |
 | **[CypherStack](https://github.com/ScorpionCodeBr/cypherstack)** | Decentralized publishing platform (Python + TypeScript) with signed posts, local moderation, and anti-spam admission quotas. | Python · TypeScript | [`v0.2.1`](https://github.com/ScorpionCodeBr/cypherstack/releases/tag/v0.2.1) · CI passing |
 
