@@ -7,7 +7,7 @@
 [![Hub CI](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)
 [![BankProof Lean 4 Check](https://github.com/ScorpionCodeBr/bank-proof/actions/workflows/lean-formal-check.yml/badge.svg)](https://github.com/ScorpionCodeBr/bank-proof/issues/1)
 
-> **Portal Web Unificado (PT-BR / EN):** **[https://scorpioncodebr.github.io/](https://scorpioncodebr.github.io/)** — busca, filtros por trilha, 13 sites/apps ao vivo, 6 Releases com assinatura SLSA/Sigstore e 31 teoremas Lean 4.
+> **Portal Web Unificado (PT-BR / EN):** **[https://scorpioncodebr.github.io/](https://scorpioncodebr.github.io/)** — busca, filtros por trilha, 14 sites/apps ao vivo, 6 Releases com assinatura SLSA/Sigstore e 31 teoremas Lean 4.
 
 Building deterministic, auditable, open-source protocols and tools across **four focused tracks** — prioritizing verifiable math over blind trust, offline-first resilience, and transparent limits.
 
@@ -42,8 +42,9 @@ Auditable solvency, deterministic UTXO/BFT consensus, and Bitcoin-anchored finan
 ## 3. Public Policy Monographs & Interactive Sites · *Debate Público & Simuladores Ao Vivo*
 Published live on GitHub Pages for open economic, monetary, and infrastructure debate:
 
+- **[Digitalização Soberana de Moedas Estrangeiras e Câmara Virtual de Câmbio (`sovereign-fx-clearing`)](https://scorpioncodebr.github.io/sovereign-fx-clearing/)** ([repo](https://github.com/ScorpionCodeBr/sovereign-fx-clearing)) — Trilingual working paper (**PT-BR / EN / ES**) + interactive IMF BPM6 T-account, PvP clearing, and TWAP bank-capitalization simulator proposing state-anchored 1:1 foreign-currency mirroring and 24/7 atomic PvP Forex rails.
 - **[The Computerized Economy & The Multilateral Obligation Clearinghouse](https://scorpioncodebr.github.io/multilateral-clearing-economy/)** ([repo](https://github.com/ScorpionCodeBr/multilateral-clearing-economy)) — Trilingual monograph (**EN / PT-BR / ES**) + live browser & Python integer-cent graph-clearing simulator connecting tokenized solvency, smart-contract retail consignment, and proportional multilateral clearing of trade bills, checks, promissory notes, and *precatórios*.
-- **[O Quantum da Impressão Monetária](https://scorpioncodebr.github.io/quantum-monetario/)** ([repo](https://github.com/ScorpionCodeBr/quantum-monetario)) — Editorial essay on fiat supply opacity, wartime counterfeiting, outsourced currency printing, and continuous blockchain auditability.
+- **[O Quantum da Impressão Monetária](https://scorpioncodebr.github.io/quantum-monetario/)** ([repo](https://github.com/ScorpionCodeBr/quantum-monetario)) — Trilingual editorial essay backed by 15 primary sources (Bank of England, ECB, Fed, BCB, IMF, CRS, Kroll) on fiat supply opacity, wartime counterfeiting, outsourced currency printing, and continuous cryptographic auditability.
 - **[Propostas Drex / Pix](https://github.com/ScorpionCodeBr/propostas-drex-pix)** — Trilingual public-debate proposals originally submitted to Brazil's programmable financial infrastructure (Drex) pilot.
 - **[Farol](https://github.com/ScorpionCodeBr/farol)** — Technical & public-policy proposal and simulation suite for resilient terrestrial georeferencing in Brazil.
 
