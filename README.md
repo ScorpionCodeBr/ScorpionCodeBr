@@ -61,8 +61,28 @@ Published live on GitHub Pages for open economic, monetary, and infrastructure d
 
 ---
 
+## 5. Brazil Public-Service Projects · *Projetos de Interesse Público — Brasil*
+Open, trilingual (PT-BR / EN / ES) projects attacking documented Brazilian public-service problems, each with honest limits:
+
+- **[VIGIA-AI](https://github.com/ScorpionCodeBr/vigia-ai)** — Open architecture for continuous AI-assisted public-budget auditing, with deterministic compliance detectors.
+- **[Lastro Aberto (`brl-stablecoin-scorecard`)](https://github.com/ScorpionCodeBr/brl-stablecoin-scorecard)** — Read-only scorecard reconciling BRL stablecoin on-chain supply against published reserve attestations, with a disclosure-lag detector.
+- **[Comprovantes Verificáveis](https://github.com/ScorpionCodeBr/comprovantes-verificaveis)** — Verifiable receipts: a proposed standard and working demo so a receipt can actually prove itself to third parties.
+- **[Prova Pronta](https://github.com/ScorpionCodeBr/prova-pronta)** — Evidence packet generator for non-technicians: drop a file or e-mail, get a self-verifying packet with a plain-language certificate.
+- **[Dores do Brasil](https://github.com/ScorpionCodeBr/dores-do-brasil)** — Umbrella index of nine documented problems of Brazil and the nine open projects below:
+  - **[Confirma & Repassa](https://github.com/ScorpionCodeBr/confirma-e-repassa)** — SUS appointment confirmation that passes the slot of whoever cannot come to the next person in the queue.
+  - **[Benefício Sem Erro](https://github.com/ScorpionCodeBr/beneficio-sem-erro)** — Offline INSS benefit document check, letter explainer, and 30-day deadline warnings.
+  - **[Pausa Antes do Pix](https://github.com/ScorpionCodeBr/pausa-antes-do-pix)** — Anti-scam training for Pix payments, and what to do in the first minutes if a scam already happened.
+  - **[CadÚnico no Prazo](https://github.com/ScorpionCodeBr/cadunico-no-prazo)** — Cadastro Único update deadlines in plain language, offline, with no sign-up.
+  - **[Alerta Claro](https://github.com/ScorpionCodeBr/alerta-claro)** — Alert linter and template builder for Civil Defence: completeness score and plain-language fixes before an alert goes out.
+  - **[MEI em Dia](https://github.com/ScorpionCodeBr/mei-em-dia)** — Offline obligations calendar, revenue-ceiling warnings, and mailbox rehearsal for individual micro-entrepreneurs (MEI).
+  - **[Ônibus na Hora](https://github.com/ScorpionCodeBr/onibus-na-hora)** — Municipal GTFS kit: from the spreadsheet city hall already has to the timetable every passenger app understands.
+  - **[Fila da Creche](https://github.com/ScorpionCodeBr/fila-da-creche)** — Open, transparent creche waitlist template checkable by protocol number, with no child's name exposed.
+  - **[Preço Líquido Rural](https://github.com/ScorpionCodeBr/preco-liquido-rural)** — Offline net-price comparator and CAR pendency explainer for family farmers.
+
+---
+
 ## Continuous Quality & Maintenance · *Automação Padronizada*
-All 21 code repositories are connected to **[`ai-auto-improve-hub`](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)** — a centralized, staggered-schedule GitHub Actions architecture with strict test baselines, global pause control (`control.json`), and human-reviewed atomic Pull Requests.
+The 21 repositories monitored in the hub's portfolio dashboard are connected to **[`ai-auto-improve-hub`](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)** — a centralized, staggered-schedule GitHub Actions architecture with strict test baselines, global pause control (`control.json`), and human-reviewed atomic Pull Requests.
 
 ---
 
