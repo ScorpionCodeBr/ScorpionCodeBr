@@ -7,7 +7,7 @@
 [![Hub CI](https://github.com/ScorpionCodeBr/ai-auto-improve-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)
 [![BankProof Lean 4 Check](https://github.com/ScorpionCodeBr/bank-proof/actions/workflows/lean-formal-check.yml/badge.svg)](https://github.com/ScorpionCodeBr/bank-proof/issues/1)
 
-> **Portal Web Unificado (PT-BR / EN):** **[https://scorpioncodebr.github.io/](https://scorpioncodebr.github.io/)** — busca, filtros por trilha, 14 sites/apps ao vivo, 6 Releases com assinatura SLSA/Sigstore e 31 teoremas Lean 4.
+> **Portal Web Unificado (PT-BR / EN):** **[https://scorpioncodebr.github.io/](https://scorpioncodebr.github.io/)** — busca, filtros por trilha, 28 sites ao vivo, 6 Releases com assinatura SLSA/Sigstore e 31 teoremas Lean 4.
 
 Building deterministic, auditable, open-source protocols and tools across **four focused tracks** — prioritizing verifiable math over blind trust, offline-first resilience, and transparent limits.
 
@@ -29,7 +29,7 @@ Auditable solvency, deterministic UTXO/BFT consensus, and Bitcoin-anchored finan
 
 | Project | Focus | Highlights |
 |---|---|---|
-| **[BankProof](https://github.com/ScorpionCodeBr/bank-proof)** | Continuous public Proof of Liabilities & banking solvency. | **Open Challenge ([Issue #1](https://github.com/ScorpionCodeBr/bank-proof/issues/1)):** Prove the 9 Merkle sum-tree theorems in Lean 4 with zero `sorry`. |
+| **[BankProof](https://github.com/ScorpionCodeBr/bank-proof)** | Continuous public Proof of Liabilities & banking solvency. | **Lean 4 Challenge ([Issue #1](https://github.com/ScorpionCodeBr/bank-proof/issues/1), closed as completed):** Prove the 9 Merkle sum-tree theorems in Lean 4 with zero `sorry`. |
 | **[OnionCoin](https://github.com/ScorpionCodeBr/OnionCoin)** | Deterministic UTXO cryptocurrency (`UTXO_ONION_STREAM` + `Chrono-Bond BFT`). | Rust workspace + zero-dependency Python oracle; 0 onion hashes on cooperative settle. |
 | **[Satoshi Dollar](https://github.com/ScorpionCodeBr/satoshi-dollar)** | BTC-backed synthetic dollar design with DLC vaults & threshold oracles. | Python simulation + Rust Taproot/MuSig2 vault math (`satd-vault`). |
 | **[Satoshi Mirror](https://github.com/ScorpionCodeBr/satoshi-mirror)** | Synthetic asset & derivatives emulation anchored to Bitcoin L1 vaults. | Closed v1.0 engineering ruler (20/20 slices). |
@@ -82,11 +82,11 @@ Open, trilingual (PT-BR / EN / ES) projects attacking documented Brazilian publi
 ---
 
 ## Continuous Quality & Maintenance · *Automação Padronizada*
-The 21 repositories monitored in the hub's portfolio dashboard are connected to **[`ai-auto-improve-hub`](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)** — a centralized, staggered-schedule GitHub Actions architecture with strict test baselines, global pause control (`control.json`), and human-reviewed atomic Pull Requests.
+The hub's portfolio dashboard monitors all 41 public repositories, and 21 of them run the daily improvement loop of **[`ai-auto-improve-hub`](https://github.com/ScorpionCodeBr/ai-auto-improve-hub)** — a centralized, staggered-schedule GitHub Actions architecture with strict test baselines, global pause control (`control.json`), and small gated pull requests (auto-merged on green CI in most repositories; the trading-robot simulator is pinned and human-reviewed — full caller inventory in the hub's `docs/CALLERS.md`).
 
 ---
 
 ### How to Contribute · *Como Contribuir*
-- **Formal verification:** Take on the Lean 4 Merkle sum-tree proof challenge in [`bank-proof#1`](https://github.com/ScorpionCodeBr/bank-proof/issues/1).
+- **Formal verification:** Review or extend the Lean 4 Merkle sum-tree proofs in [`bank-proof`](https://github.com/ScorpionCodeBr/bank-proof) — the original challenge, [`bank-proof#1`](https://github.com/ScorpionCodeBr/bank-proof/issues/1), is closed as completed.
 - **Real-world testing:** Test the Windows installers for [LIV](https://github.com/ScorpionCodeBr/cypherlibrary/issues/3) or [VOX](https://github.com/ScorpionCodeBr/cypheraudio/issues/4), or review plain-language docs.
 - **Public debate:** Share feedback, critiques, or adversarial reviews on any specification or monograph via GitHub Issues.
